@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'drupal/legacy-project',
-        'pretty_version' => '10.6.21',
-        'version' => '10.6.21.0',
-        'reference' => 'e0ad49ac6286e4cea1380f28e06bc02dd88f3932',
+        'pretty_version' => '10.6.22',
+        'version' => '10.6.22.0',
+        'reference' => 'b85c30e4d335efc39c5e775ac1fdffcf32d20e27',
         'type' => 'project',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -68,9 +68,9 @@
             ),
         ),
         'drupal/core' => array(
-            'pretty_version' => '10.6.21',
-            'version' => '10.6.21.0',
-            'reference' => '7953509367583b3df58cd6ac559a187bc284f115',
+            'pretty_version' => '10.6.22',
+            'version' => '10.6.22.0',
+            'reference' => 'e775021854e2878f00dafe47f3090b3a1fdbf0ab',
             'type' => 'drupal-core',
             'install_path' => __DIR__ . '/../../core',
             'aliases' => array(),
@@ -79,24 +79,24 @@
         'drupal/core-annotation' => array(
             'dev_requirement' => false,
             'replaced' => array(
-                0 => '10.6.21',
+                0 => '10.6.22',
             ),
         ),
         'drupal/core-assertion' => array(
             'dev_requirement' => false,
             'replaced' => array(
-                0 => '10.6.21',
+                0 => '10.6.22',
             ),
         ),
         'drupal/core-class-finder' => array(
             'dev_requirement' => false,
             'replaced' => array(
-                0 => '10.6.21',
+                0 => '10.6.22',
             ),
         ),
         'drupal/core-composer-scaffold' => array(
-            'pretty_version' => '10.6.21',
-            'version' => '10.6.21.0',
+            'pretty_version' => '10.6.22',
+            'version' => '10.6.22.0',
             'reference' => 'db17b59620ce1c142a34dc017d9e696ce4771e55',
             'type' => 'composer-plugin',
             'install_path' => __DIR__ . '/../drupal/core-composer-scaffold',
@@ -106,90 +106,90 @@
         'drupal/core-datetime' => array(
             'dev_requirement' => false,
             'replaced' => array(
-                0 => '10.6.21',
+                0 => '10.6.22',
             ),
         ),
         'drupal/core-dependency-injection' => array(
             'dev_requirement' => false,
             'replaced' => array(
-                0 => '10.6.21',
+                0 => '10.6.22',
             ),
         ),
         'drupal/core-diff' => array(
             'dev_requirement' => false,
             'replaced' => array(
-                0 => '10.6.21',
+                0 => '10.6.22',
             ),
         ),
         'drupal/core-discovery' => array(
             'dev_requirement' => false,
             'replaced' => array(
-                0 => '10.6.21',
+                0 => '10.6.22',
             ),
         ),
         'drupal/core-event-dispatcher' => array(
             'dev_requirement' => false,
             'replaced' => array(
-                0 => '10.6.21',
+                0 => '10.6.22',
             ),
         ),
         'drupal/core-file-cache' => array(
             'dev_requirement' => false,
             'replaced' => array(
-                0 => '10.6.21',
+                0 => '10.6.22',
             ),
         ),
         'drupal/core-file-security' => array(
             'dev_requirement' => false,
             'replaced' => array(
-                0 => '10.6.21',
+                0 => '10.6.22',
             ),
         ),
         'drupal/core-filesystem' => array(
             'dev_requirement' => false,
             'replaced' => array(
-                0 => '10.6.21',
+                0 => '10.6.22',
             ),
         ),
         'drupal/core-front-matter' => array(
             'dev_requirement' => false,
             'replaced' => array(
-                0 => '10.6.21',
+                0 => '10.6.22',
             ),
         ),
         'drupal/core-gettext' => array(
             'dev_requirement' => false,
             'replaced' => array(
-                0 => '10.6.21',
+                0 => '10.6.22',
             ),
         ),
         'drupal/core-graph' => array(
             'dev_requirement' => false,
             'replaced' => array(
-                0 => '10.6.21',
+                0 => '10.6.22',
             ),
         ),
         'drupal/core-http-foundation' => array(
             'dev_requirement' => false,
             'replaced' => array(
-                0 => '10.6.21',
+                0 => '10.6.22',
             ),
         ),
         'drupal/core-php-storage' => array(
             'dev_requirement' => false,
             'replaced' => array(
-                0 => '10.6.21',
+                0 => '10.6.22',
             ),
         ),
         'drupal/core-plugin' => array(
             'dev_requirement' => false,
             'replaced' => array(
-                0 => '10.6.21',
+                0 => '10.6.22',
             ),
         ),
         'drupal/core-project-message' => array(
-            'pretty_version' => '10.6.21',
-            'version' => '10.6.21.0',
+            'pretty_version' => '10.6.22',
+            'version' => '10.6.22.0',
             'reference' => 'd1da83722735cb0f7ccabf9fef7b5607b442c3a8',
             'type' => 'composer-plugin',
             'install_path' => __DIR__ . '/../drupal/core-project-message',
@@ -199,13 +199,13 @@
         'drupal/core-proxy-builder' => array(
             'dev_requirement' => false,
             'replaced' => array(
-                0 => '10.6.21',
+                0 => '10.6.22',
             ),
         ),
         'drupal/core-recommended' => array(
-            'pretty_version' => '10.6.21',
-            'version' => '10.6.21.0',
-            'reference' => 'a04b201a7dfb24f14c267439425e8f7419b939c7',
+            'pretty_version' => '10.6.22',
+            'version' => '10.6.22.0',
+            'reference' => '95a684ce2e8a0320f9295744b692c456b665c90b',
             'type' => 'metapackage',
             'install_path' => null,
             'aliases' => array(),
@@ -214,36 +214,36 @@
         'drupal/core-render' => array(
             'dev_requirement' => false,
             'replaced' => array(
-                0 => '10.6.21',
+                0 => '10.6.22',
             ),
         ),
         'drupal/core-serialization' => array(
             'dev_requirement' => false,
             'replaced' => array(
-                0 => '10.6.21',
+                0 => '10.6.22',
             ),
         ),
         'drupal/core-transliteration' => array(
             'dev_requirement' => false,
             'replaced' => array(
-                0 => '10.6.21',
+                0 => '10.6.22',
             ),
         ),
         'drupal/core-utility' => array(
             'dev_requirement' => false,
             'replaced' => array(
-                0 => '10.6.21',
+                0 => '10.6.22',
             ),
         ),
         'drupal/core-uuid' => array(
             'dev_requirement' => false,
             'replaced' => array(
-                0 => '10.6.21',
+                0 => '10.6.22',
             ),
         ),
         'drupal/core-vendor-hardening' => array(
-            'pretty_version' => '10.6.21',
-            'version' => '10.6.21.0',
+            'pretty_version' => '10.6.22',
+            'version' => '10.6.22.0',
             'reference' => '0ded64f65ef468e19823ed1917852fed8b2f0895',
             'type' => 'composer-plugin',
             'install_path' => __DIR__ . '/../drupal/core-vendor-hardening',
@@ -253,7 +253,7 @@
         'drupal/core-version' => array(
             'dev_requirement' => false,
             'replaced' => array(
-                0 => '10.6.21',
+                0 => '10.6.22',
             ),
         ),
         'drupal/field_layout' => array(
@@ -269,9 +269,9 @@
             ),
         ),
         'drupal/legacy-project' => array(
-            'pretty_version' => '10.6.21',
-            'version' => '10.6.21.0',
-            'reference' => 'e0ad49ac6286e4cea1380f28e06bc02dd88f3932',
+            'pretty_version' => '10.6.22',
+            'version' => '10.6.22.0',
+            'reference' => 'b85c30e4d335efc39c5e775ac1fdffcf32d20e27',
             'type' => 'project',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
@@ -323,9 +323,9 @@
             'dev_requirement' => false,
         ),
         'guzzlehttp/guzzle' => array(
-            'pretty_version' => '7.16.1',
-            'version' => '7.16.1.0',
-            'reference' => '81755d989b3007ca7f88a069857553cd08e7dc2e',
+            'pretty_version' => '7.16.3',
+            'version' => '7.16.3.0',
+            'reference' => 'c88a78082757dd5a0c44191651535259fcb6e605',
             'type' => 'library',
             'install_path' => __DIR__ . '/../guzzlehttp/guzzle',
             'aliases' => array(),
@@ -341,9 +341,9 @@
             'dev_requirement' => false,
         ),
         'guzzlehttp/psr7' => array(
-            'pretty_version' => '2.13.2',
-            'version' => '2.13.2.0',
-            'reference' => 'adee536f95101929f262b8c59e8a61472f347d58',
+            'pretty_version' => '2.13.4',
+            'version' => '2.13.4.0',
+            'reference' => 'ad5e3f872690e1151e1171de2963150fc45ea1e3',
             'type' => 'library',
             'install_path' => __DIR__ . '/../guzzlehttp/psr7',
             'aliases' => array(),

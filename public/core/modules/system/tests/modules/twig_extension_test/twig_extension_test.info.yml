@@ -4,7 +4,7 @@ description: 'Support module for testing Twig extensions.'
 package: Testing
 # version: VERSION
 
-# Information added by Drupal.org packaging script on 2026-11-06
-version: '10.6.21'
+# Information added by Drupal.org packaging script on 2026-11-18
+version: '10.6.22'
 project: 'drupal'
-datestamp: 1794005938
+datestamp: 1795022026
