@@ -13,7 +13,7 @@ libraries-extend:
     - not_a_string:
         expected: 'an exception'
 
-# Information added by Drupal.org packaging script on 2026-11-18
-version: '10.6.22'
+# Information added by Drupal.org packaging script on 2026-11-25
+version: '10.6.23'
 project: 'drupal'
-datestamp: 1795022026
+datestamp: 1795627889
