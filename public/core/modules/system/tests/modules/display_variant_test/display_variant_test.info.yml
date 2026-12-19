@@ -4,7 +4,7 @@ description: 'Support module for testing display variants.'
 package: Testing
 # version: VERSION
 
-# Information added by Drupal.org packaging script on 2026-11-25
-version: '10.6.23'
+# Information added by Drupal.org packaging script on 2026-12-16
+version: '10.6.24'
 project: 'drupal'
-datestamp: 1795627889
+datestamp: 1797446270
